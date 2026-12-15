@@ -1,0 +1,13 @@
+{
+  "key.category.killsounds.main": "Kill Sounds",
+  "key.killsounds.open_gui": "Open Kill Sounds menu",
+  "killsounds.screen.title": "Kill Sounds",
+  "killsounds.screen.hint": "Put .mp3 files in .minecraft/killsounds/",
+  "killsounds.screen.empty": "No .mp3 files found",
+  "killsounds.screen.volume": "Volume: %s%%",
+  "killsounds.screen.test": "Play (Test)",
+  "killsounds.screen.off": "Off",
+  "killsounds.screen.refresh": "Refresh",
+  "killsounds.screen.done": "Done",
+  "killsounds.screen.page": "Page %s / %s"
+}

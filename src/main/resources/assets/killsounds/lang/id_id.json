@@ -1,0 +1,13 @@
+{
+  "key.category.killsounds.main": "Kill Sounds",
+  "key.killsounds.open_gui": "Buka menu Kill Sounds",
+  "killsounds.screen.title": "Kill Sounds",
+  "killsounds.screen.hint": "Taruh file .mp3 di .minecraft/killsounds/",
+  "killsounds.screen.empty": "Tidak ada file .mp3",
+  "killsounds.screen.volume": "Volume: %s%%",
+  "killsounds.screen.test": "Putar (Tes)",
+  "killsounds.screen.off": "Mati",
+  "killsounds.screen.refresh": "Segarkan",
+  "killsounds.screen.done": "Selesai",
+  "killsounds.screen.page": "Halaman %s / %s"
+}
